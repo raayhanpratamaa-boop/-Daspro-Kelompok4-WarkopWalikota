@@ -1,8 +1,11 @@
-KELOMPOK 4 :
-MOH.RAYHAN PRATAMA TAHIR (266250108)
-MALIKUZZAMAN ( 266250107 )
-MUH.REZKY MAULANA.PUTRA (266250105)
-AHMAD NUR AFANDY (266250106)
+# KELOMPOK 4 :
+# MOH.RAYHAN PRATAMA TAHIR (266250108)
+# MALIKUZZAMAN ( 266250107 )
+# MUH.REZKY MAULANA.PUTRA (266250105)
+# AHMAD NUR AFANDY (266250106)
+
+## rayhan
+
 def anggota1_proses_jalangkote(nama_menu, harga_menu, stok_menu):
 
     subtotal = 0
@@ -58,3 +61,19 @@ def anggota1_proses_jalangkote(nama_menu, harga_menu, stok_menu):
             print("Pesanan dibatalkan!")
 
     return [subtotal, total_porsi]
+
+##malik
+
+def anggota2_hitung_diskon_biaya(subtotal, total_porsi):
+
+    diskon = 0
+    biaya_layanan = 3000
+
+    if subtotal > 60000:
+        diskon = 10000
+
+    if total_porsi >= 5:
+        biaya_layanan = 0
+
+    return [diskon, biaya_layanan]
+
