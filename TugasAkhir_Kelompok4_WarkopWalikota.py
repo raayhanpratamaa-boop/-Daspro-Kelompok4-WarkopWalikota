@@ -77,3 +77,15 @@ def anggota2_hitung_diskon_biaya(subtotal, total_porsi):
 
     return [diskon, biaya_layanan]
 
+##putra
+
+def anggota3_cek_voucher(kode):
+
+    vokal = "AIUEO"
+
+    if len(kode) == 9 and kode[0].upper() in vokal and kode[-1].upper() in vokal:
+        return True
+    else:
+        return False
+
+
